@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- SEO -->
+    <title>ChaosWeb — Портфолио Frontend разработчика</title>
+    <meta name="description" content="Портфолио Олега — frontend веб-дизайнера. Разработка сайтов на HTML, CSS, JS и React.js.">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="ChaosWeb — Портфолио Frontend разработчика">
+    <meta property="og:description" content="Создаю сайты на чистом коде и React.js. Опыт более 3 лет.">
+    <meta property="og:type" content="website">
+
+    <meta name="description" content="Нужен современный адаптивный сайт? Frontend-веб-дизайнер: вёрстка от 320 до 1920px, портфолио с фильтрами работ и форма связи. Смотрите работы!">
+</head>
+<body>
+
+    <!-- ГОЛОВА -->
+
+    <header>
+
+        <nav>
+            <ul>
+                <li><a data-page="pages/home.html">Главная</a></li>
+                <li><a data-page="pages/portfolio.html">Портфолио</a></li>
+                <li><a data-page="pages/contact.html">Связь</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- ОСНОВА -->
+
+    <main id="app">
+    </main>
+
+    <!-- Модальное окно -->
+
+    <div class="modal" id="modal" aria-hidden="true">
+        <div class="modal-bg" data-close></div>
+        <div class="modal-window" role="dialog" aria-modal="true">
+
+            <div class="modal-gallery-wrap">
+                <button class="gallery-arrow gallery-prev" id="gallery-prev" aria-label="Назад">‹</button>
+                <div class="modal-gallery" id="modal-gallery"></div>
+                <button class="gallery-arrow gallery-next" id="gallery-next" aria-label="Вперёд">›</button>
+                <div class="gallery-counter" id="gallery-counter"></div>
+            </div>
+
+            <div class="modal-body">
+                <h2 id="modal-title"></h2>
+                <p id="modal-text"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ПОДВАЛ -->
+
+    <footer>
+        <p>© 2025 Mors | Frontend Web Designer. Все права защищены.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
