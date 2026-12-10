@@ -20,7 +20,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const cardsData = [
         {
             img: "assets/main-page.png",
-            title: "Тег новые",
+            title: "Визитка веб-дизайнера",
             text: "На этом сайте я сделал форму обратной связи на главном экране и на втором экране имеется блок портфолио",
             category: "new",
             images: [
@@ -29,40 +29,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 "assets/contact-page.png"
             ]
         },
-        {
-            img: "assets/main-page.png",
-            title: "Тег новые",
-            text: "На этом сайте я сделал форму обратной связи на главном экране и на втором экране имеется блок портфолио",
-            category: "new",
-            images: [
-                "assets/main-page.png",
-                "assets/port-page.png",
-                "assets/contact-page.png"
-            ]
-        },
-        {
-            img: "assets/main-page.png",
-            title: "Тег популярные",
-            text: "На этом сайте я сделал форму обратной связи на главном экране и на втором экране имеется блок портфолио",
-            category: "popular",
-            images: [
-                "assets/main-page.png",
-                "assets/port-page.png",
-                "assets/contact-page.png"
-            ]
-        },
-        {
-            img: "assets/main-page.png",
-            title: "Тег популярные",
-            text: "На этом сайте я сделал форму обратной связи на главном экране и на втором экране имеется блок портфолио",
-            category: "popular",
-            images: [
-                "assets/main-page.png",
-                "assets/port-page.png",
-                "assets/contact-page.png"
-            ]
-        },
-        
     ];
     let currentFilter = 'all';
 
